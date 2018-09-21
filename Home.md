@@ -1,4 +1,1 @@
-Welcome to the DevopsAws27Aug2018 wiki!
-
-
-This my Repo
+https://aws.amazon.com/blogs/security/tag/best-practices/
